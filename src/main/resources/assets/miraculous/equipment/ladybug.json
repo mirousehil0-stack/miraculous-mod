@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "miraculous:ladybug"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "miraculous:ladybug"
+      }
+    ]
+  }
+}

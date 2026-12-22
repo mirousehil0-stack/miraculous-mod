@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:cookie",
+    "minecraft:red_dye",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "miraculous:ladybug_macaron",
+    "count": 2
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "miraculous:cat_noir"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "miraculous:cat_noir"
+      }
+    ]
+  }
+}

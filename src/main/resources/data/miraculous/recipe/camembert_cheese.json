@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:milk_bucket",
+    "minecraft:yellow_dye",
+    "minecraft:bread"
+  ],
+  "result": {
+    "id": "miraculous:camembert_cheese",
+    "count": 2
+  }
+}

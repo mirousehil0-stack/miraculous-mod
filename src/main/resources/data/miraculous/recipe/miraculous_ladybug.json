@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "miraculous:kwami_essence",
+    "minecraft:red_dye",
+    "minecraft:glowstone_dust"
+  ],
+  "result": {
+    "id": "miraculous:miraculous_ladybug",
+    "count": 2
+  }
+}

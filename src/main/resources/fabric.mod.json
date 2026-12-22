@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "miraculous",
+  "version": "${version}",
+  "name": "Miraculous: Ladybug & Cat Noir",
+  "description": "Updated for Minecraft Fabric 1.21.11! Features transformation suits, visible grappling Yo-Yo string, 27-slot Yo-Yo storage, Lucky Charm, Cataclysm, and Miraculous Ladybug wave that restores Cataclysm, Creeper, and TNT damage.",
+  "authors": [
+    "Miraculous Fan Mod"
+  ],
+  "license": "MIT",
+  "icon": "assets/miraculous/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.miraculous.mod.MiraculousMod"
+    ]
+  },
+  "mixins": [
+    "miraculous.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

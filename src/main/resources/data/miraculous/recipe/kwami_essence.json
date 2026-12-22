@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "ADA",
+    " G "
+  ],
+  "key": {
+    "G": "minecraft:glowstone_dust",
+    "A": "minecraft:amethyst_shard",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "miraculous:kwami_essence",
+    "count": 2
+  }
+}

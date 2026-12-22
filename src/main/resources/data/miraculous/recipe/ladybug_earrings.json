@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RBR",
+    " K ",
+    " G "
+  ],
+  "key": {
+    "R": "minecraft:red_dye",
+    "B": "minecraft:black_dye",
+    "K": "miraculous:kwami_essence",
+    "G": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "miraculous:ladybug_earrings",
+    "count": 1
+  }
+}
