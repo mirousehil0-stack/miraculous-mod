@@ -80,7 +80,7 @@ public class CatStaffItem extends Item {
         } else {
             Vec3d look = user.getRotationVec(1.0f);
             user.setVelocity(look.x * 1.15, 0.95, look.z * 1.15);
-            user.velocityModified = true;
+            user.velocityDirty = true;
             user.fallDistance = 0;
 
             if (!world.isClient()) {
