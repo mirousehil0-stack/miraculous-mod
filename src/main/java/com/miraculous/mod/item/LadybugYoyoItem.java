@@ -113,7 +113,7 @@ public class LadybugYoyoItem extends Item {
 
             double speed = (hit.getType() == HitResult.Type.BLOCK) ? Math.min(2.15, Math.max(1.1, dist * 0.14)) : 1.35;
             user.setVelocity(dir.x * speed, Math.max(0.45, dir.y * speed + 0.18), dir.z * speed);
-            user.velocityModified = true;
+            user.velocityDirty = true;
             user.fallDistance = 0;
 
             if (!world.isClient() && world instanceof ServerWorld serverWorld) {
@@ -139,8 +139,8 @@ public class LadybugYoyoItem extends Item {
     private void openYoyoStorage(PlayerEntity player, ItemStack yoyoStack) {
         SimpleInventory inv = new SimpleInventory(STORAGE_SIZE) {
             @Override
-            public void onClose(PlayerEntity p) {
-                super.onClose(p);
+            public void markDirty() {
+                super.markDirty();
                 DefaultedList<ItemStack> saved = DefaultedList.ofSize(STORAGE_SIZE, ItemStack.EMPTY);
                 for (int i = 0; i < STORAGE_SIZE; i++) {
                     ItemStack s = this.getStack(i);
