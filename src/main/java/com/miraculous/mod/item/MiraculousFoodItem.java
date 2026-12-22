@@ -1,5 +1,6 @@
 package com.miraculous.mod.item;
 
+import com.miraculous.mod.MiraculousMod;
 import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.effect.StatusEffectInstance;
 import net.minecraft.entity.effect.StatusEffects;
@@ -22,11 +23,11 @@ public class MiraculousFoodItem extends Item {
     public ItemStack finishUsing(ItemStack stack, World world, LivingEntity user) {
         if (!world.isClient() && user instanceof PlayerEntity player) {
             if (isMacaron) {
-                player.getItemCooldownManager().remove(ModItems.LADYBUG_YOYO.getDefaultStack());
+                player.getItemCooldownManager().remove(MiraculousMod.id("ladybug_yoyo"));
                 player.addStatusEffect(new StatusEffectInstance(StatusEffects.REGENERATION, 100, 0));
                 player.sendMessage(Text.translatable("message.miraculous.tikki_fed").formatted(Formatting.LIGHT_PURPLE), true);
             } else {
-                player.getItemCooldownManager().remove(ModItems.CAT_STAFF.getDefaultStack());
+                player.getItemCooldownManager().remove(MiraculousMod.id("cat_staff"));
                 player.addStatusEffect(new StatusEffectInstance(StatusEffects.STRENGTH, 100, 0));
                 player.sendMessage(Text.translatable("message.miraculous.plagg_fed").formatted(Formatting.GREEN), true);
             }
